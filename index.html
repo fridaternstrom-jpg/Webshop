@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="css/styles.css" rel="stylesheet">
+    <script src="js/index.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Playwrite+US+Modern:wght@100..400&family=Playwrite+US+Trad:wght@100..400&display=swap" rel="stylesheet">
@@ -32,10 +33,81 @@
 </header>
 <!-- Brödsmulor här på vissa sidor -->
 <main>
-<picture>
-    <img id="hero-img" src="images/hero1500.jpg" alt="Närbild på stickad, färgglad tröja">
-</picture>
+<div id="hero-container">
+    <picture>
+    <!-- Lägga in den största storleken med en min-width, men kolla först var den passar -->
 
+    <source srcset="images/hero800.avif 800w,
+    images/hero1500.avif 1500w,
+    images/hero1980.avif 1980w"
+    type="images/avif"
+    sizes="100w">
+
+    <img id="hero-img"
+    src="images/hero800.jpg"
+    srcset="images/hero800.jpg 800w,
+    images/hero1500.jpg 1500w,
+    images/hero1980.jpg 1980w"
+    sizes="100w"
+    width="800"
+    height="611"
+    alt="Närbild på stickad, färgglad tröja"
+    fetchpriority="high">
+    </picture>
+
+    <div class="ontop-box">
+        <h1>Handstickat, åt dig</h1>
+        <div class="link-box">
+        <a href="#">Koftor <span class="symbol hidden">➜</span></a>
+        <a href="#">Vantar <span class="symbol hidden">➜</span></a>
+        </div>
+    </div>
+</div>
+
+<div class="margin-container">
+
+<section class="unique">
+    <h2>Unika plagg - alltid med personlig prägel</h2>
+    <p>Varje plagg som vi stickar har utan tvekan sin egen personlighet,
+        vilket bara är början på dess helt egen historia som väntar på
+        att få upplevas.</p>
+    <a href="products.html">Se alla produkter<span class="symbols">➜</span></a>
+</section>
+
+<section class="preview">
+    <h2>Populära produkter</h2>
+    <article class="preview-product">
+        <div class="product-container">
+        <!-- Kanske behöver läggas till sizes sedan? -->
+        <picture>
+
+            <source srcset="images/detailsheeting300.avif 300w,
+            images/detailsheeting500.avif 500w,
+            images/detailsheeing800.avif 800w"
+            sizes="30vw"
+            type="image/avif">
+
+            <img class="preview-img"
+            src="images/detailsheeting300.jpg"
+            srcset="images/detailsheeting300.jpg 300w,
+            images/detailsheeting500.jpg 500w,
+            images/detailsheeting800.jpg 800w"
+            sizes="30vw"
+            width="300"
+            height="292"
+            alt="Detalj från grön kofta med får"
+            fetchpriority="high">
+
+        </picture>
+        <h3>Sheeting</h3>
+        <p>Från 1650 kr</p>
+        <a href="sheeting.html"></a>
+        </div>
+    </article>
+</section>
+
+
+</div>
 
 </main>
     
