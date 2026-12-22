@@ -1,0 +1,56 @@
+:root {
+    --lavender: #DACDEB;
+    --mint: #E8F2E9;
+    --gray: #D9D9D9;
+    --traditional: "Playwrite US Trad", cursive;
+    --modern: "Playwrite US Modern", cursive;
+    --regular: "Inria Sans", sans-serif;
+}
+
+* {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding-top: 60px;
+    padding-bottom: 10px;
+}
+
+#hamburger-menu {
+    border: none;
+    background-color: white;
+    cursor: pointer;
+}
+
+#hamburger-icon {
+    width: 3.5rem;
+}
+
+nav li {
+    list-style: none;
+}
+
+#head-logo {
+    width: 4rem;
+    align-self: center;
+}
+
+#shopping-cart {
+    width: 3.5rem;
+}
+
+#hero-img {
+    width: 100%;
+}
+
+.hidden {
+    display: none;
+}
