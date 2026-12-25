@@ -18,4 +18,20 @@ function addSymbols() {
 
 addSymbols();
 
-window.addEventListener("resize", addSymbols);
+const flowerPower = document.querySelector("#flower-power");
+
+function addProducts() {
+    if (window.matchMedia("(min-width: 450px)").matches) {
+        flowerPower.classList.remove("hidden");
+    } else {
+        flowerPower.classList.add("hidden");
+    }
+}
+
+addProducts();
+
+
+
+window.addEventListener("resize", addSymbols, addProducts);
+
+
