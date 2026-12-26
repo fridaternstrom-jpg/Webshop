@@ -18,6 +18,11 @@ body {
     box-sizing: border-box;
 }
 
+body img {
+    margin: 0;
+    display: block;
+}
+
 /* Header och nav */
 #header-container {
     display: flex;
@@ -235,7 +240,7 @@ nav li {
 
 #knitting-img {
     width: 100%;
-    height: fit-content;
+    height: auto;
 }
 
 #handmade-box {
@@ -303,14 +308,8 @@ nav li {
 
 /* FAQ-sektionen */
 .faq {
+    padding-top: 10px;
     background-color: var(--mint);
-    width: 100%;
-    margin: 0;
-    padding: 0;
-}
-
-.faq-container {
-    width: 100%;
 }
 
 .faq-container h2{
@@ -318,8 +317,136 @@ nav li {
     border-bottom: solid black 1px;
     font-size: 1.3rem;
     padding-top: 30px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-bottom: 10px;
 }
 
+.faq-container p {
+    font-family: var(--regular);
+    margin-left: 20px;
+    margin-right: 20px;
+    padding-bottom: 20px;
+    text-decoration: underline;
+    font-size: 1.2rem;
+    border-bottom: solid black 1px;
+}
+
+#last-faq {
+    border-bottom: none;
+    margin-bottom: 3px;
+}
+
+.lone-line {
+    border-top: solid black 1px;
+    margin-top: 0;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-bottom: 30px;;
+}
+
+/* Sticka-själv-sektion */
+.knit-it {
+    position: relative;
+}
+
+#folded-img {
+    width: 100%;
+    height: auto;
+}
+
+.knit-it-text {
+    background-color: var(--grayseethrough);
+    position: absolute;
+    bottom: 0;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.knit-it-text h2 {
+    font-family: var(--modern);
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+.knit-it-text p {
+    font-family: var(--regular);
+    font-size: 1rem;
+    margin-left: 10px;
+}
+
+.knit-it-text a {
+background-color: var(--mint);
+padding: 10px 40px;
+color: black;
+text-decoration: none;
+font-family: var(--regular);
+font-weight: 600;
+font-size: 1.3rem;
+align-self: center;
+}
+
+/* Footern */
+footer {
+    background-color: var(--lavender);
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+
+}
+
+.footer-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+}
+
+#footer-logo {
+    width: 6rem;
+    margin: 0;
+    padding: 0;
+}
+
+#footer-logo-text {
+    margin: 0;
+    padding: 0 0 30px;
+    font-family: var(--traditional);
+    font-size: 1.4rem;
+}
+
+.footer-info {
+    font-family: var(--regular);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.footer-header {
+    align-self: center;
+    text-align: center;
+    width: calc(100% - 20px);
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-bottom: solid black 1px;
+    padding-bottom: 5px;
+    margin-bottom: 0;
+}
+
+.footer-text {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.bolder {
+    font-weight: 600;
+    margin-right: 0;
+}
+
+.unite {
+    display: flex;
+}
 
 
 
