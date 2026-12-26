@@ -145,23 +145,59 @@
 </div>
 <section class="handmade">
 <picture>
-    <source srcset="images/knitting800.avif 800w,
-                images/knitting1500.avif 1500w,
-                images/knitting1980.avif 1980w"
+    <source srcset="images/knitting-small800.avif 800w,
+                images/knitting-small1500.avif 1500w"
                 sizes="100vw"
-                type="image/avif">
+                type="image/avif"
+                media="(max-width: 799px)">
+
+    <source srcset="images/knitting1500.avif 1500w,
+    images/knitting1980.avif 1980w"
+    sizes="100vw"
+    type="image/avif"
+    media="(min-width: 800px)">
+
+    <source srcset="images/knitting1500.jpg 1500w,
+    images/knitting1980.jpg 1980w"
+    sizes="100vw"
+    type="image/jpeg"
+    media="(min-width: 800px)">
+
 
                 <img id="knitting-img"
-                src="images/knitting800.jpg"
-                srcset="images/knitting800.jpg 800w,
-                images/knitting1500.jpg 1500w,
-                images/knitting1980.jpg 1980w"
+                src="images/knitting-small800.jpg"
+                srcset="images/knitting-small800.jpg 800w,
+                images/knitting-small1500.jpg 1500w"
                 sizes="100vw"
                 width="800"
                 height="1047"
                 alt="Händer som stickar med brunt garn"
                 loading="lazy">
 </picture>
+    <div id="handmade-box">
+        <h2>Handstickat är kvalitet framför kvantitet</h2>
+        <p id="handmade-info">Ett personligt hantverk som du kan bära med dig varje dag</p>
+    </div>
+        <div id="material-process">
+            <div class="materials">
+                <div class="material-icons">
+                    <img id="sheep-icon" src="images/icons/sheep.svg" alt="">
+                    <img id="cotton-icon" src="images/icons/cotton.svg" alt="">
+                </div>
+                <p class="info-p">Naturliga material</p>
+            </div>
+            <div class="process">
+                <img id="hearts-icon" src="images/icons/hearts.svg" alt="">
+                <p class="info-p">Personlig process</p>
+            </div>
+        </div>
+</section>
+
+<section class="faq">
+    <div class="faq-container">
+        <h2>Vanliga frågor</h2>
+        <p>Hur lång tid tar det att få ett plagg uppstickat?</p>
+    </div>
 </section>
 
 

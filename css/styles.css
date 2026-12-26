@@ -227,16 +227,100 @@ nav li {
 }
 
 /* Sektion om handgjort */
-
-.handmade picture {
-    width: 100%;
-    margin: 0;
+.handmade {
+    position: relative;
+    display: flex;
+    flex-direction: column;
 }
 
 #knitting-img {
     width: 100%;
     height: fit-content;
 }
+
+#handmade-box {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    background-color:var(--grayseethrough);
+}
+
+#handmade-box h2 {
+    font-family: var(--modern);
+    margin-left: 10px;
+    font-weight: 400;
+}
+
+#handmade-info {
+    font-family: var(--regular);
+    margin-left: 15px;
+    margin-right: 15px;
+    font-size: 1.3rem;
+}
+
+#material-process {
+    position: absolute;
+    bottom: 40px;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.materials {
+    display: flex;
+    flex-direction: column;
+}
+
+.material-icons {
+    display: flex;
+    align-self: center;
+}
+
+#sheep-icon {
+    width: 4rem;
+}
+
+#cotton-icon {
+    width: 2rem;
+}
+
+#hearts-icon {
+    width: 4rem;
+}
+
+.info-p {
+    font-family: var(--modern);
+    color: white;
+    margin: 0;
+}
+
+.process {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* FAQ-sektionen */
+.faq {
+    background-color: var(--mint);
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.faq-container {
+    width: 100%;
+}
+
+.faq-container h2{
+    font-family: var(--modern);
+    border-bottom: solid black 1px;
+    font-size: 1.3rem;
+    padding-top: 30px;
+}
+
+
 
 
 @media(min-width: 450px){
