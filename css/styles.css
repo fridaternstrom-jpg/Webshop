@@ -166,7 +166,9 @@ nav li {
 
 .previews {
     display: grid;
-    grid-template-columns: 1fr 0.2fr;
+    grid-auto-flow: column;
+    grid-template-columns: 1fr 0.1fr;
+    gap: 5px;
     width: 100%;
 }
 
@@ -179,6 +181,18 @@ nav li {
     align-self: center;
     width: 4rem;
     margin-left: 10px;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.left-arrow {
+    align-self: center;
+    width: 4rem;
+    margin-left: 10px;
+    background-color: white;
+    border: none;
+    cursor: pointer;
 }
 
 .preview-product {
@@ -212,6 +226,17 @@ nav li {
     align-self: center;
 }
 
+/* Sektion om handgjort */
+
+.handmade picture {
+    width: 100%;
+    margin: 0;
+}
+
+#knitting-img {
+    width: 100%;
+    height: fit-content;
+}
 
 
 @media(min-width: 450px){
@@ -226,7 +251,7 @@ nav li {
 }
 
 .previews {
-    grid-template-columns: 1fr 1fr 0.2fr;
+    grid-template-columns: 1fr 1fr 0.1fr;
     grid-template-rows: 1fr;
 }
 
@@ -248,18 +273,18 @@ nav li {
 
 .product-container h3 {
     margin: 0;
-    font-size: 1.4rem;
+    font-size: 1rem;
 }
 
 .product-container p {
-    font-size: 1 rem;
+    font-size: 0.9rem;
 }
 
 .product-link {
     text-decoration: none;
     color: black;
     font-weight: 600;
-    font-size: 1.1rem;
+    font-size: 0.9rem;
     padding: 4px 30px;
     Background-color: var(--lavender);
     align-self: center;

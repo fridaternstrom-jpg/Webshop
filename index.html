@@ -77,8 +77,11 @@
 <section class="preview-box">
     <h2>Populära produkter</h2>
     <div class="previews">
-        <img src="images/icons/arrow-left.svg" alt="" class="hidden">
+        <button type="button" class="left-arrow hidden" aria-label="Visa föregående produkt">
+            <img src="images/icons/arrow-left.svg" alt="">
+        </button>
         <article class="preview-product" id="sheeting">
+        
             <div class="product-container">
                 <!-- Kanske behöver läggas till sizes sedan? -->
                 <picture>
@@ -106,29 +109,29 @@
         <a class="product-link" href="sheeting.html">Se mer</a>
             </div>
         </article>
-
-        <img src="images/icons/arrow-right.svg" class="right-arrow" alt="">
-
+        <button type="button" class="right-arrow" aria-label="Visa nästa produkt">
+            <img src="images/icons/arrow-right.svg" alt="">
+        </button>
         <article class="preview-product hidden" id="flower-power">
             <div class="product-container">
                 <!-- Kanske behöver läggas till sizes sedan? -->
                 <picture>
 
-                <source srcset="images/detailsheeting300.avif 300w,
-                images/detailsheeting500.avif 500w,
-                images/detailsheeting800.avif 800w"
+                <source srcset="images/detailflower300.avif 300w,
+                images/detailflower500.avif 500w,
+                images/detailflower800.avif 800w"
                 sizes="30vw"
                 type="image/avif">
 
                 <img class="preview-img"
-                src="images/detailsheeting300.jpg"
-                srcset="images/detailsheeting300.jpg 300w,
-                images/detailsheeting500.jpg 500w,
-                images/detailsheeting800.jpg 800w"
+                src="images/detailflower300.jpg"
+                srcset="images/detailflower300.jpg 300w,
+                images/detailflower500.jpg 500w,
+                images/detailflower800.jpg 800w"
                 sizes="30vw"
                 width="300"
-                height="292"
-                alt="Detalj från grön kofta med får"
+                height="300"
+                alt="Detalj från vante med färgglatt blommönster"
                 fetchpriority="high">
 
                 </picture>
@@ -139,9 +142,32 @@
         </article>
     </div>
 </section>
-
-
 </div>
+<section class="handmade">
+<picture>
+    <source srcset="images/knitting800.avif 800w,
+                images/knitting1500.avif 1500w,
+                images/knitting1980.avif 1980w"
+                sizes="100vw"
+                type="image/avif">
+
+                <img id="knitting-img"
+                src="images/knitting800.jpg"
+                srcset="images/knitting800.jpg 800w,
+                images/knitting1500.jpg 1500w,
+                images/knitting1980.jpg 1980w"
+                sizes="100vw"
+                width="800"
+                height="1047"
+                alt="Händer som stickar med brunt garn"
+                loading="lazy">
+</picture>
+</section>
+
+
+
+
+
 
 </main>
     

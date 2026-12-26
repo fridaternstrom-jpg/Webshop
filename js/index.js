@@ -32,6 +32,7 @@ addProducts();
 
 
 
-window.addEventListener("resize", addSymbols, addProducts);
+window.addEventListener("resize", addSymbols);
+window.addEventListener("resize", addProducts);
 
 
