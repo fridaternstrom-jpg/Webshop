@@ -20,5 +20,32 @@ addSymbols();
 
 window.addEventListener("resize", addSymbols);
 
+/* För slideshow */
+const previewBox = document.querySelector(".preview-box");
+const carousel = previewBox.querySelector(".article-carousel");
+const rightButton = previewBox.querySelector(".to-the-right");
+const leftButton = previewBox.querySelector(".to-the-left");
+const articleWidth = previewBox.querySelector(".preview-product").clientWidth;
 
+rightButton.addEventListener("click", nextArticle);
+leftButton.addEventListener("click", previousArticle);
+
+function nextArticle() {
+    const maxScroll = carousel.scrollWidth - carousel.clientWidth;
+
+    if(carousel.scrollLeft < maxScroll - 1){
+    carousel.scrollBy({left: articleWidth, top: 0, behavior: "smooth"});
+} else {
+    carousel.scrollTo({left: 0, top: 0, behavior: "smooth"});
+}
+}
+
+function previousArticle() {
+    const maxScroll = carousel.scrollWidth - carousel.clientWidth;
+    if(carousel.scrollLeft > 1){
+    carousel.scrollBy({left: -articleWidth, top: 0, behavior: "smooth"});
+    } else {
+        carousel.scrollTo({left: maxScroll, top: 0, behavior: "smooth"});
+    }
+}
 
