@@ -10,12 +10,9 @@
 }
 
 * {
-    box-sizing: inherit;
-}
-
-body {
-    margin: 0;
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body img {
@@ -157,31 +154,40 @@ nav li {
 /* Populära produkter-förhandsvisning */
 
 .preview-box {
+    max-width: 800px;
+    margin: auto;
+    width: 100%;
+    padding-top: 40px;
+}
+
+.preview-box button {
+    position: absolute;
+    top: 50%;
+}
+
+.article-carousel {
+    overflow-x: scroll;
     display: flex;
-    flex-direction: column;
+    scroll-snap-type: x mandatory;
+}
+
+.preview-product {
+    border: 3px solid var(--darkgray);
+    font-family: var(--regular);
+    min-width: 100%;
+    min-height: 200px;
+    display: flex;
     align-items: center;
     justify-content: center;
+    scroll-snap-align: center;
 }
 
 .preview-box h2 {
     font-family: var(--modern);
     font-weight: 400;
     align-self: start;
+    padding-bottom: 10px;
 }
-
-.previews {
-    display: grid;
-    grid-auto-flow: column;
-    grid-template-columns: 1fr 0.1fr;
-    gap: 5px;
-    width: 100%;
-}
-
-.preview-img {
-    width: 100%;
-    height: fit-content;
-}
-
 .right-arrow {
     align-self: center;
     width: 4rem;
@@ -200,10 +206,7 @@ nav li {
     cursor: pointer;
 }
 
-.preview-product {
-    border: 3px solid var(--darkgray);
-    font-family: var(--regular);
-}
+
 
 .product-container {
    padding: 25px 25px 10px;
