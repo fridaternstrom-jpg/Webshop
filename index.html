@@ -80,6 +80,7 @@
         <button type="button" class="left-arrow hidden" aria-label="Visa föregående produkt">
             <img src="images/icons/arrow-left.svg" alt="">
         </button>
+        <div class="article-carousel">
         <article class="preview-product" id="sheeting">
         
             <div class="product-container">
@@ -109,9 +110,7 @@
         <a class="product-link" href="sheeting.html">Se mer</a>
             </div>
         </article>
-        <button type="button" class="right-arrow" aria-label="Visa nästa produkt">
-            <img src="images/icons/arrow-right.svg" alt="">
-        </button>
+        
         <article class="preview-product hidden" id="flower-power">
             <div class="product-container">
                 <!-- Kanske behöver läggas till sizes sedan? -->
@@ -140,6 +139,41 @@
         <a class="product-link" href="flowerpower.html">Se mer</a>
             </div>
         </article>
+
+        <article class="preview-product hidden" id="yellow">
+            <div class="product-container">
+                <!-- Kanske behöver läggas till sizes sedan? -->
+                <picture>
+
+                <source srcset="images/yellow-detail300.avif 300w,
+                images/yellow-detail500.avif 500w,
+                images/yellow-detail800.avif 800w"
+                sizes="30vw"
+                type="image/avif">
+
+                <img class="preview-img"
+                src="images/yellow-detail300.jpg"
+                srcset="images/yellow-detail300.jpg 300w,
+                images/yellow-detail500.jpg 500w,
+                images/yellow-detail800.jpg 800w"
+                sizes="30vw"
+                width="300"
+                height="329"
+                alt="Detalj från gul tröja med färgglatt ok"
+                fetchpriority="high">
+
+                </picture>
+        <h3>Flower Power</h3>
+        <p>Från 380 kr</p>
+        <a class="product-link" href="flowerpower.html">Se mer</a>
+            </div>
+        </article>
+        </div>
+
+        <button type="button" class="right-arrow" aria-label="Visa nästa produkt">
+            <img src="images/icons/arrow-right.svg" alt="">
+        </button>
+        
     </div>
 </section>
 </div>

@@ -218,7 +218,7 @@ nav li {
 }
 
 .product-container p {
-    font-size: 1 rem;
+    font-size: 1rem;
 }
 
 .product-link {
@@ -450,6 +450,103 @@ footer {
 .unite {
     display: flex;
 }
+
+/* Enskild produktsida */
+
+/* Brödsmulor */
+#breadcrumbs {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    gap: 2px;
+    padding: 5px;
+    font-family: var(--regular);
+}
+
+.old-crumb a{
+    text-decoration: none;
+    color: var(--darkgray);
+}
+
+.product-overview {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-overview h1 {
+    font-family: var(--modern);
+    font-weight: 400;
+    font-size: 1.8rem;
+    margin: 0 auto;
+    padding-top: 40px;
+}
+
+.product-img-view{
+    display: grid;
+    grid-template-columns: 1fr 6fr 1fr;
+    margin-top: 10px;
+}
+
+.product-img-view picture {
+    grid-column: 2;
+}
+.big-product-img {
+    width: 100%;
+    height: auto;
+}
+
+#arrow-right {
+    width: 3rem;
+    grid-column: 3;
+    justify-self: center;
+    align-self: center;
+}
+
+#arrow-left {
+    width: 3rem;
+    grid-column: 1;
+}
+
+.product-description {
+    font-family: var(--regular);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.name-price {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1.2fr 1fr;
+    align-items: center;
+    gap: 10px;
+}
+
+.name-price h2 {
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 10px;
+    margin-right: 80px;
+    padding: 0;
+}
+
+.price {
+    margin-bottom: 0;
+}
+
+.choose-box {
+    display: flex;
+    background-color: var(--gray);
+    margin: 10px;
+    padding: 0;
+}
+
+.choose-box p {
+    margin: 10px 10px;
+    padding: 0;
+}
+
+
 
 
 

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="css/styles.css" rel="stylesheet">
-    <script src="js/index.js" defer></script>
+    <script src="js/product.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Playwrite+US+Modern:wght@100..400&family=Playwrite+US+Trad:wght@100..400&display=swap" rel="stylesheet">
@@ -38,15 +38,36 @@
     <li class="fresh-crumb">Sheeting</li>
 </ol>
 <main>
-    <h1>Ullkofta - "Sheeting"</h1>
     <div class="product-overview">
-    <img class="product-arrow hidden" src="images/icons/arrow-right.svg" alt="">
+    <h1>Ullkofta - "Sheeting"</h1>
+        <div class="product-img-view">
+            <img class="hidden" id="arrow-left" src="images/icons/arrow-left.svg" alt="">
 
-    <picture>
-        <!-- Helbild -->
-    </picture>
+            <picture>
 
-    <img class="product-arrow" src="images/icons/arrow-left.svg" alt="">
+            <source srcset="images/sheeting-big500.avif 500w,
+            images/sheeting-big800.avif 800w,
+            images/sheeting-big1200.avif 1200w,
+            images/sheeting-big1800.avif 1800w"
+            sizes="85vw"
+            type="image/avif">
+
+            <img class="big-product-img"
+            src="images/sheeting-big500.jpg"
+            srcset="images/sheeting-big500.jpg 500w,
+            images/sheeting-big800.jpg 800w,
+            images/sheeting-big1200.jpg 1200w,
+            images/sheeting-big1800.jpg 1800w"
+            sizes="85vw"
+            width="500"
+            height="658"
+            alt="Översikt på grön och blå kofta med får längs med oket"
+            fetchpriority="high">
+
+            </picture>
+
+            <img id="arrow-right" src="images/icons/arrow-right.svg" alt="">
+        </div>
     </div>
     <div class="product-images">
         <!-- Småbilder av produkten -->
