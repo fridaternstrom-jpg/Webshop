@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/styles.css" rel="stylesheet">
+    <script src="js/index.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Playwrite+US+Modern:wght@100..400&family=Playwrite+US+Trad:wght@100..400&display=swap" rel="stylesheet">
+    <title>Min kofta</title>
+</head>
+<body>
+<header>
+    <div id="header-container">
+        <div id="nav-container">
+            <div id="menu-box">
+                <button type="button" id="hamburger-menu" aria-label="Öppna menyn"><img id="hamburger-icon" src="images/icons/burger-bars.svg" alt="">
+                </button>
+                <button type="button" id="close-menu" aria-label="Stäng menyn" class="hidden"><img src="images/icons/x-mark.svg" alt=""></button>
+            </div>  
+            <nav id="menu" class="hidden">
+                <ul>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+            </nav>
+        </div>
+    <a href="index.html"><img id="head-logo"src="images/logo.svg" alt="Till startsidan"></a>
+    <a  href="#"><img id="shopping-cart" src="images/icons/shopping-bag.svg" alt="Till varukorgen"></a>
+    </div>
+</header>
+<ol id="breadcrumbs">
+    <li class="old-crumb"><a href="index.html">Start ></a></li>
+    <li class="old-crumb"><a href="products.html">Alla produkter ></a></li>
+    <li class="old-crumb"><a href="cardigans.html">Koftor ></a></li>
+    <li class="fresh-crumb">Sheeting</li>
+</ol>
+<main>
+    <h1>Ullkofta - "Sheeting"</h1>
+    <div class="product-overview">
+    <img class="product-arrow hidden" src="images/icons/arrow-right.svg" alt="">
+
+    <picture>
+        <!-- Helbild -->
+    </picture>
+
+    <img class="product-arrow" src="images/icons/arrow-left.svg" alt="">
+    </div>
+    <div class="product-images">
+        <!-- Småbilder av produkten -->
+    </div>
+
+    <div class="product-description">
+        <div class="name-price">
+        <h2>Sheeting</h2>
+        <p class="price">Från 1650 kr</p>
+            <div class="choose-box">
+                <p>Välj en storlek</p>
+                <!-- chevron -->  
+            </div>
+            <div class="choose-box">
+                <p>Välj färgtema</p>
+                <!-- chevron -->
+            </div>
+        </div>
+
+        <div class="product-info">
+            <p>Sheeting</p>
+            <p>Storlek:</p><p id="size">S</p>
+            <p>Färgtema:</p><p id="colors">Natur</p>
+            <p>Beräknad kostnad:</p><p id="cost">1650:-</p>
+        </div>
+
+        <button type="submit" class="buy-button">
+            <span>Lägg i varukorg</span>
+            <img class="buy-cart" src="images/icons/shopping-bag.svg" alt="">
+        </button>
+
+        <div class="purple-info">
+            <h3>Sheeting</h3>
+            <p>Aldrig ett udda får!</p>
+            <p>Sheeting är stickad efter mönster från DROPS Design och finns att få uppstickad 
+                i storlekarna S, M och L. Lägg till eventuella personliga detaljer i varukorgen.
+            </p>
+            <div class="sheep-garden">
+                <!-- svart får -->
+            </div>
+            <p>Den här koftan stickas i 100% fårull, och med 100% omtanke.</p>
+
+            <p class="color-schemes">Färgteman:</p>
+            <div class="color-box">
+                <p>Natur:</p>
+                <!-- Färger -->
+            </div>
+            <div class="color-box">
+                <p>Mörkt:</p>
+                <!-- Färger -->
+            </div>
+        </div>
+    </div>
+
+
+
+</main>
+    <footer>
+        <div class="footer-top">
+        <a href="index.html" aria-label="Till startsidan"><img src="images/logo.svg" id="footer-logo"></a>
+        <p id="footer-logo-text">Min kofta</p>
+        </div>
+
+        <div class="footer-info">
+            <p class="footer-header">Kontakt</p>
+            <p class="footer-text">Kontakta oss om du har frågor om beställning, eller om du behöver hjälp med ett stickprojekt!</p>
+            <div class="unite">
+                <p class="bolder footer-text">E-post:</p>
+                <p class="footer-text">minkofta@sticka.nu</p>
+            </div>
+            <p class="footer-header">Om oss</p>
+            <p class="footer-text">Vi är ett litet, familjärt företag, verksamma i Skåne. Läs mer om oss här: <a href="about.html">Om oss</a></p>
+            <p class="footer-header">Mer från Min kofta</p>
+            <p class="footer-text">Får du inte nog av oss? Besök oss på sociala medier!</p>
+            <div class="unite">
+                <!-- logo -->
+                 <p class="footer-text">Facebook</p>
+            </div>
+            <div class="unite">
+                <!-- logo -->
+                 <p class="footer-text">Instagram</p>
+            </div>
+            <div class="unite">
+                <!-- logo -->
+                 <p class="footer-text">Youtube</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

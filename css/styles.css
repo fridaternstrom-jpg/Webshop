@@ -385,6 +385,7 @@ font-family: var(--regular);
 font-weight: 600;
 font-size: 1.3rem;
 align-self: center;
+border-radius: 5px;;
 }
 
 /* Footern */
@@ -421,6 +422,7 @@ footer {
     display: flex;
     flex-direction: column;
     width: 100%;
+    align-items: center;
 }
 
 .footer-header {
@@ -437,6 +439,7 @@ footer {
 .footer-text {
     margin-left: 20px;
     margin-right: 20px;
+    max-width: 400px;
 }
 
 .bolder {
@@ -459,6 +462,10 @@ footer {
     color: black;
     font-size: 1.4rem;
     padding-left: 20px;
+}
+
+.unique a {
+    font-size: 1.6rem;
 }
 
 .previews {
@@ -484,7 +491,7 @@ footer {
 
 .product-container h3 {
     margin: 0;
-    font-size: 1rem;
+    font-size: 1.1rem;
 }
 
 .product-container p {
@@ -500,5 +507,40 @@ footer {
     Background-color: var(--lavender);
     align-self: center;
 }
+
+#material-process {
+    bottom: 20%;
+    gap: 50px;
+}
+
+#sheep-icon {
+    width: 6rem;
+}
+
+#hearts-icon {
+    width: 5rem;
+}
+
+.info-p {
+    font-size: 1.4rem;
+}
+
+.faq-container h2{
+font-size: 1.6rem;
+}
+
+.knit-it-text h2 {
+    font-size: 1.6rem;
+    margin-bottom: 0;
+}
+
+.knit-it-text p {
+    font-size: 1.4rem;
+}
+
+.knit-it-text a {
+    font-size: 1.5rem;
+}
+
 
 }
