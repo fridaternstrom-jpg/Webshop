@@ -28,7 +28,7 @@ body img {
     padding-top: 60px;
     padding-bottom: 10px;
 }
-
+/* Meny för mobil */
 #hamburger-menu {
     border: none;
     background-color: white;
@@ -39,13 +39,54 @@ body img {
     width: 3.5rem;
 }
 
+#nav-container {
+    position: relative;
+    align-self: stretch;
+}
+
+#menu-box {
+    position: relative;
+    z-index: 2;
+}
+
+#menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    padding-top: 80px;
+    width: 250px;
+    background-color: white;
+}
+
+#close-menu {
+    width: 3rem;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+}
+
 nav li {
     list-style: none;
+    padding: 5px;
+    font-size: 1.2rem;
+    border-bottom: 1px solid gray;
+    width: 100%;
+}
+
+nav li:hover{
+    background-color: var(--lavender);
+}
+
+nav a {
+    color: black;
 }
 
 #head-logo {
     width: 4rem;
     align-self: center;
+    position: relative;
+    z-index: 2;
 }
 
 #shopping-cart {
@@ -99,7 +140,8 @@ nav li {
 
 .ontop-box a {
     color: black;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
+    font-weight: 500;
     padding-left: 5px;
 }
 
@@ -123,6 +165,7 @@ nav li {
     justify-content: center;
     background-color: var(--lavender);
     margin: 0 auto;
+    padding: 15px 10px;
     border-radius: 10px;
 }
 
@@ -147,8 +190,8 @@ nav li {
     font-weight: 600;
     align-self: start;
     margin-left: 20px;
-    padding-top: 20px;
-    padding-bottom: 50px;
+    padding-top: 30px;
+    padding-bottom: 40px;
 }
 
 /* Populära produkter-förhandsvisning */
@@ -250,20 +293,22 @@ nav li {
 
 #handmade-box h2 {
     font-family: var(--modern);
-    margin-left: 10px;
+    margin: 20px 0 10px 10px;
     font-weight: 400;
+    line-height: 1.3;
 }
 
 #handmade-info {
     font-family: var(--regular);
     margin-left: 15px;
     margin-right: 15px;
+    margin-bottom: 15px;
     font-size: 1.3rem;
 }
 
 #material-process {
     position: absolute;
-    bottom: 40px;
+    bottom: 60px;
     align-self: center;
     display: flex;
     flex-direction: column;
@@ -322,6 +367,7 @@ nav li {
 
 .faq-container p {
     font-family: var(--regular);
+    margin: 20px 20px 0;
     margin-left: 20px;
     margin-right: 20px;
     padding-bottom: 20px;
@@ -346,6 +392,7 @@ nav li {
 /* Sticka-själv-sektion */
 .knit-it {
     position: relative;
+    
 }
 
 #folded-img {
@@ -360,18 +407,24 @@ nav li {
     padding: 30px 20px;
     display: flex;
     flex-direction: column;
+    width: 100%;
 }
 
 .knit-it-text h2 {
     font-family: var(--modern);
     font-size: 1.3rem;
     font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 15px;
+    max-width: 450px;
 }
 
 .knit-it-text p {
     font-family: var(--regular);
     font-size: 1rem;
     margin-left: 10px;
+    margin-bottom: 15px;
+    max-width: 450px;
 }
 
 .knit-it-text a {
@@ -392,7 +445,6 @@ footer {
     display: flex;
     flex-direction: column;
     padding-top: 30px;
-
 }
 
 .footer-top {
@@ -432,21 +484,22 @@ footer {
     border-bottom: solid black 1px;
     padding-bottom: 5px;
     margin-bottom: 0;
+    margin-top: 20px;
 }
 
 .footer-text {
-    margin-left: 20px;
-    margin-right: 20px;
+    margin: 10px 20px 5px 20px;
     max-width: 400px;
 }
 
 .bolder {
     font-weight: 600;
-    margin-right: 0;
 }
 
 .unite {
     display: flex;
+    justify-content: start;
+    align-items: start;
 }
 
 /* Enskild produktsida */
@@ -606,7 +659,7 @@ font-size: 1.6rem;
 
 @media(min-width: 480px) {
     
-
+/* Karusellen med populära artiklar*/
 .article-carousel{
     gap: 5px;
 }
@@ -639,4 +692,30 @@ font-size: 1.6rem;
     Background-color: var(--lavender);
     align-self: center;
 }
+
+#handmade-box h2 {
+    padding: 10px;
+    font-size: 2rem;
+}
+
+#handmade-info {
+    font-size: 1.5rem;
+    padding: 10px;
+}
+
+.info-p {
+    font-size: 1.5rem;
+}
+
+
+.knit-it-text h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.knit-it-text p {
+    padding-bottom: 10px;
+}
+
+
 }
