@@ -41,7 +41,6 @@
     <div class="product-overview">
     <h1>Ullkofta - "Sheeting"</h1>
         <div class="product-img-view">
-            <img class="hidden" id="arrow-left" src="images/icons/arrow-left.svg" alt="">
 
             <picture>
 
@@ -52,7 +51,7 @@
             sizes="85vw"
             type="image/avif">
 
-            <img class="big-product-img"
+            <img class="big-product-img" id="big-sheeting"
             src="images/sheeting-big500.jpg"
             srcset="images/sheeting-big500.jpg 500w,
             images/sheeting-big800.jpg 800w,
@@ -66,11 +65,48 @@
 
             </picture>
 
-            <img id="arrow-right" src="images/icons/arrow-right.svg" alt="">
         </div>
     </div>
     <div class="product-images">
-        <!-- Småbilder av produkten -->
+        <picture>
+            <source srcset="images/detailsheeting300.avif 300w,
+            images/detailsheeting500.avif 500w"
+            sizes="25vw"
+            type="image/avif">
+
+            <img class="thumbnails" id="sheeting-thumb"
+            src="images/detailsheeting300.jpg"
+            srcset="images/detailsheeting300.jpg 300w,
+            images/detailsheeting500.jpg 500w"
+            sizes="25vw"
+            width="300"
+            height="292"
+            alt="Detalj från grön och blå kofta med får längs oket">
+        </picture>
+        <picture>
+
+            <source srcset="images/sheeting-back-thumb.avif"
+            type="image/avif">
+
+            <img class="thumbnails" id="sheeting-back-thumb"
+            src="images/sheeting-back-thumb.jpg"
+            width="400"
+            height="362"
+            alt="Detalj av baksidan på blå och grön kofta med får">
+
+        </picture>
+
+        <picture>
+             <source srcset="images/sheeting-video-thumb.avif"
+            type="image/avif">
+
+            <img class="thumbnails" id="sheeting-video-thumb"
+            src="images/sheeting-video-thumb.jpg"
+            width="500"
+            height="346"
+            alt="Förhandsvisning av video på grön och blå kofta med får">
+        </picture>
+        
     </div>
 
     <div class="product-description">
