@@ -65,9 +65,30 @@
 
             </picture>
 
+            <picture>
+                 <source srcset="images/sheeting-back800.avif 800w,
+            images/sheeting-back1200.avif 1200w,
+            images/sheeting-back1800.avif 1800w"
+            sizes="85vw"
+            type="image/avif">
+
+            <img class="big-product-img hidden" id="big-sheeting-back"
+            src="images/sheeting-back800.jpg"
+            srcset="images/sheeting-back800.jpg 800w,
+            images/sheeting-back1200.jpg 1200w,
+            images/sheeting-back1800.jpg 1800w"
+            sizes="85vw"
+            width="800"
+            height="1207"
+            alt="Översikt på baksidan av en grön och blå kofta med får">
+            </picture>
+
+
+
         </div>
     </div>
     <div class="product-images">
+        <div class="overlay active" id="nr1">
         <picture>
             <source srcset="images/detailsheeting300.avif 300w,
             images/detailsheeting500.avif 500w"
@@ -83,6 +104,8 @@
             height="292"
             alt="Detalj från grön och blå kofta med får längs oket">
         </picture>
+        </div>
+        <div class="overlay" id="nr2">
         <picture>
 
             <source srcset="images/sheeting-back-thumb.avif"
@@ -95,7 +118,8 @@
             alt="Detalj av baksidan på blå och grön kofta med får">
 
         </picture>
-
+        </div>
+        <div class="overlay" id="nr3">
         <picture>
              <source srcset="images/sheeting-video-thumb.avif"
             type="image/avif">
@@ -106,7 +130,7 @@
             height="346"
             alt="Förhandsvisning av video på grön och blå kofta med får">
         </picture>
-        
+        </div>
     </div>
 
     <div class="product-description">

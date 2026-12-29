@@ -537,7 +537,17 @@ footer {
     flex-direction: column;
     align-items: center;
     margin-top: 10px;
+    width: 100%;
+    height: 600px;
 }
+
+.product-img-view img,
+.product-img-view video {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
 
 .big-product-img {
     width: 100%;
@@ -556,7 +566,25 @@ footer {
 .product-images img {
     width: 100%;
     height: 80px;
+}
+
+.overlay {
+    position: relative;
+    width: fit-content;
     cursor: pointer;
+}
+
+.overlay::after {
+content: "";
+position: absolute;
+inset: 0;
+background-color: var(--grayseethrough);
+opacity: 1;
+transition: opacity 0.2s;
+}
+
+.overlay.active::after {
+    opacity: 0;
 }
 
 
