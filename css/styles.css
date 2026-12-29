@@ -70,7 +70,7 @@ body img {
 
 nav li {
     list-style: none;
-    padding: 5px;
+    padding: 10px;
     font-size: 1.2rem;
     border-bottom: 1px solid gray;
     width: 100%;
@@ -170,6 +170,7 @@ nav a {
     margin: 0 auto;
     padding: 15px 10px;
     border-radius: 10px;
+    max-width: 550px;
 }
 
 .unique h2 {
@@ -919,5 +920,57 @@ footer {
         padding-bottom: 10px;
     }
 
+
+}
+
+@media(min-width: 800px) {
+
+    /* Sprider ut menyn */
+    #menu-box {
+        display: none;
+    }
+
+    #header-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    #header-container > a:first-of-type {
+        order: 1;
+    }
+
+    #nav-container {
+        position: static;
+        order: 2;
+    }
+
+    #header-container > a:last-of-type {
+        order: 3;
+    }
+
+    #menu {
+        display: block;
+        padding: 0;
+        width: auto;
+        position: static;
+    }
+
+    #menu ul {
+        display: flex;
+        gap: 1rem;
+    }
+
+    #menu li {
+        border: none;
+    }
+
+    #shopping-cart {
+        order: 3;
+    }
+
+    #to-be-gone {
+        display: none;
+    }
 
 }
