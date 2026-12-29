@@ -520,6 +520,47 @@ footer {
     color: var(--darkgray);
 }
 
+/* "Alla produkter"-sidan */
+
+.product-page {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.product-page h1 {
+    margin-top: 20px;
+font-family: var(--modern);
+}
+
+.type-of-product {
+    
+    display: grid;
+    grid-template-columns:(repeat(4, 1fr));
+    grid-template-rows:(repeat(4, 1fr));
+    margin-top: 20px;
+}
+
+.tops-header {
+    display: flex;
+    background-color: var(--lavender);
+    justify-content: space-around;
+    grid-row: 1;
+    padding: 10px;
+}
+
+.type-of-product img {
+    width: 100px;
+    height: 100px;
+}
+
+.type-of-product h2 {
+    align-self: center;
+    font-family: var(--modern);
+    font-size: 1.7rem;
+}
+
 .all-product-img {
     display: flex;
     flex-direction: column;

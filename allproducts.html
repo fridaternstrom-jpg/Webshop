@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/styles.css" rel="stylesheet">
+    <script src="js/allproducts.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Playwrite+US+Modern:wght@100..400&family=Playwrite+US+Trad:wght@100..400&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <title>Alla produkter</title>
+</head>
+<body>
+<header>
+    <div id="header-container">
+        <div id="nav-container">
+            <div id="menu-box">
+                <button type="button" id="hamburger-menu" aria-label="Öppna menyn"><img id="hamburger-icon" src="images/icons/burger-bars.svg" alt="">
+                </button>
+                <button type="button" id="close-menu" aria-label="Stäng menyn" class="hidden"><img src="images/icons/x-mark.svg" alt=""></button>
+            </div>  
+            <nav id="menu" class="hidden">
+                <ul>
+                    <li><a href="index.html">Startsidan</a></li>
+                    <li><a href="products.html">Alla produkter</a></li>
+                    <li><a href="cardigans.html">Koftor</a></li>
+                    <li><a href="mittens.html">Vantar</a></li>
+                    <li><a href="about.html">Om oss</a></li>
+                </ul>
+            </nav>
+        </div>
+    <a href="index.html"><img id="head-logo"src="images/logo.svg" alt="Till startsidan"></a>
+    <a  href="#"><img id="shopping-cart" src="images/icons/shopping-bag.svg" alt="Till varukorgen"></a>
+    </div>
+</header>
+<ol id="breadcrumbs">
+    <li class="old-crumb"><a href="index.html">Start ></a></li>
+    <li class="fresh-crumb">Alla produkter ></li>
+</ol>
+<main>
+<div class="product-page">
+
+    <h1>Alla produkter</h1>
+
+    <div class="type-of-product">
+        <div class="tops-header">
+            
+            <picture>
+            <source srcset="images/cutouttopsmall.avif 200w,
+            images/cutouttop.avif 400w"
+            sizes="20vw"
+            type="image/avif">
+
+            <img id="top"
+            src="images/cutouttopsmall.png"
+            srcset="images/cutouttopsmall.png 200w,
+            images/cutouttop.png 400w"
+            sizes="20vw"
+            width="200"
+            height="200"
+            alt=""
+            fetchpriority="high">
+            </picture>
+            
+            <h2>Koftor och tröjor</h2>
+        </div>
+
+        <div class="all-tops">
+            <article class="preview-product" id="sheeting">
+        
+            <div class="product-container">
+                <!-- Kanske behöver läggas till sizes sedan? -->
+                <picture>
+
+                <source srcset="images/detailsheeting300.avif 300w,
+                images/detailsheeting500.avif 500w,
+                images/detailsheeting800.avif 800w"
+                sizes="30vw"
+                type="image/avif">
+
+                <img class="preview-img"
+                src="images/detailsheeting300.jpg"
+                srcset="images/detailsheeting300.jpg 300w,
+                images/detailsheeting500.jpg 500w,
+                images/detailsheeting800.jpg 800w"
+                sizes="30vw"
+                width="300"
+                height="292"
+                alt="Detalj från grön kofta med får"
+                fetchpriority="high">
+
+                </picture>
+        <h3>Sheeting</h3>
+        <p>Från 1650 kr</p>
+        <a class="product-link" href="sheeting.html">Se mer</a>
+            </div>
+        </article>
+
+        </div>
+    </div>
+    
+</div>
+
+<div class="margin-container">
+
+
+</section>
+
+
+
+<section class="preview-box">
+    <h2>Populära produkter</h2>
+        <button type="button" class="to-the-left" aria-label="Visa föregående produkt">
+            <img src="images/icons/arrow-left.svg" alt="">
+        </button>
+        <div class="article-carousel">
+        <article class="preview-product" id="sheeting">
+        
+            <div class="product-container">
+                <!-- Kanske behöver läggas till sizes sedan? -->
+                <picture>
+
+                <source srcset="images/detailsheeting300.avif 300w,
+                images/detailsheeting500.avif 500w,
+                images/detailsheeting800.avif 800w"
+                sizes="30vw"
+                type="image/avif">
+
+                <img class="preview-img"
+                src="images/detailsheeting300.jpg"
+                srcset="images/detailsheeting300.jpg 300w,
+                images/detailsheeting500.jpg 500w,
+                images/detailsheeting800.jpg 800w"
+                sizes="30vw"
+                width="300"
+                height="292"
+                alt="Detalj från grön kofta med får"
+                fetchpriority="high">
+
+                </picture>
+        <h3>Sheeting</h3>
+        <p>Från 1650 kr</p>
+        <a class="product-link" href="sheeting.html">Se mer</a>
+            </div>
+        </article>
+        
+        <article class="preview-product" id="flower-power">
+            <div class="product-container">
+                <!-- Kanske behöver läggas till sizes sedan? -->
+                <picture>
+
+                <source srcset="images/detailflower300.avif 300w,
+                images/detailflower500.avif 500w,
+                images/detailflower800.avif 800w"
+                sizes="30vw"
+                type="image/avif">
+
+                <img class="preview-img"
+                src="images/detailflower300.jpg"
+                srcset="images/detailflower300.jpg 300w,
+                images/detailflower500.jpg 500w,
+                images/detailflower800.jpg 800w"
+                sizes="30vw"
+                width="300"
+                height="300"
+                alt="Detalj från vante med färgglatt blommönster"
+                fetchpriority="high">
+
+                </picture>
+        <h3>Flower Power</h3>
+        <p>Från 380 kr</p>
+        <a class="product-link" href="flowerpower.html">Se mer</a>
+            </div>
+        </article>
+
+        <article class="preview-product" id="yellow">
+            <div class="product-container">
+                <!-- Kanske behöver läggas till sizes sedan? -->
+                <picture>
+
+                <source srcset="images/yellow-detail300.avif 300w,
+                images/yellow-detail500.avif 500w,
+                images/yellow-detail800.avif 800w"
+                sizes="30vw"
+                type="image/avif">
+
+                <img class="preview-img"
+                src="images/yellow-detail300.jpg"
+                srcset="images/yellow-detail300.jpg 300w,
+                images/yellow-detail500.jpg 500w,
+                images/yellow-detail800.jpg 800w"
+                sizes="30vw"
+                width="300"
+                height="329"
+                alt="Detalj från gul tröja med färgglatt ok"
+                fetchpriority="high">
+
+                </picture>
+        <h3>Sunshine</h3>
+        <p>Från 1400 kr</p>
+        <a class="product-link" href="sunshine.html">Se mer</a>
+            </div>
+        </article>
+        </div>
+        <button type="button" class="to-the-right" aria-label="Visa nästa produkt">
+            <img src="images/icons/arrow-right.svg" alt="">
+        </button>
+</section>
+</div>
+
+
+<section class="knit-it">
+    <picture>
+        <source srcset="images/folded800.avif 800w,
+                images/folded1500.avif 1500w"
+                sizes="100vw"
+                type="image/avif"
+                media="(max-width: 799px)">
+
+    <source srcset="images/folded-wide1500.avif 1500w"
+    sizes="100vw"
+    type="image/avif"
+    media="(min-width: 800px)">
+
+    <source srcset="images/folded-wide1500.jpg 1500w"
+    sizes="100vw"
+    type="image/jpeg"
+    media="(min-width: 800px)">
+
+
+                <img id="folded-img"
+                src="images/folded800.jpg"
+                srcset="images/folded800.jpg 800w,
+                images/folded1500.jpg 1500w"
+                sizes="100vw"
+                width="800"
+                height="942"
+                alt="Färgglada koftor ligger vikta på hög"
+                loading="lazy">
+    </picture>
+    <div class="knit-it-text">
+        <h2>Vill du prova på att sticka själv?</h2>
+        <p>Vi erbjuder flera online-kurser, med start varje månad. Innan dess kan du alltid börja här:</p>
+        <a href="knittingcourse.html">Stick-kurs</a>
+    </div>
+</section>
+
+</main>
+    <footer>
+        <div class="footer-top">
+        <a href="index.html" aria-label="Till startsidan"><img src="images/logo.svg" id="footer-logo"></a>
+        <p id="footer-logo-text">Min kofta</p>
+        </div>
+
+        <div class="footer-info">
+            <p class="footer-header">Kontakt</p>
+            <p class="footer-text">Kontakta oss om du har frågor om beställning, eller om du behöver hjälp med ett stickprojekt!
+            <br><span class="bolder">E-post:</span> minkofta@sticka.nu</p>
+            <p class="footer-header">Om oss</p>
+            <p class="footer-text">Vi är ett litet, familjärt företag, verksamma i Skåne. Läs mer om oss här: <a href="about.html">Om oss</a></p>
+            <p class="footer-header">Mer från Min kofta</p>
+            <p class="footer-text">Får du inte nog av oss? Besök oss på sociala medier!</p>
+            <div class="unite">
+                <!-- logo -->
+                 <p class="footer-text">Facebook</p>
+            </div>
+            <div class="unite">
+                <!-- logo -->
+                 <p class="footer-text">Instagram</p>
+            </div>
+            <div class="unite">
+                <!-- logo -->
+                 <p class="footer-text">Youtube</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
