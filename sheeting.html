@@ -8,7 +8,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Playwrite+US+Modern:wght@100..400&family=Playwrite+US+Trad:wght@100..400&display=swap" rel="stylesheet">
-    <title>Min kofta</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">    
+<title>Min kofta</title>
 </head>
 <body>
 <header>
@@ -21,9 +22,11 @@
             </div>  
             <nav id="menu" class="hidden">
                 <ul>
-                    <li></li>
-                    <li></li>
-                    <li></li>
+                    <li><a href="index.html">Startsidan</a></li>
+                    <li><a href="products.html">Alla produkter</a></li>
+                    <li><a href="cardigans.html">Koftor</a></li>
+                    <li><a href="mittens.html">Vantar</a></li>
+                    <li><a href="about.html">Om oss</a></li>
                 </ul>
             </nav>
         </div>
@@ -143,46 +146,50 @@
         <h2>Sheeting</h2>
         <p class="price">Från 1650 kr</p>
             <div class="choose-box">
-                <p>Välj en storlek</p>
-                <!-- chevron -->  
+                <label for="size" >Välj storlek:</label>
+                <select id="size" name="size">
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                </select>
             </div>
             <div class="choose-box">
-                <p>Välj färgtema</p>
-                <!-- chevron -->
+                <label for="size" >Välj tema:</label>
+                <select id="size" name="size">
+                    <option value="S">Natur</option>
+                    <option value="M">Mörkt</option>
+                </select>
             </div>
         </div>
 
         <div class="product-info">
-            <p>Sheeting</p>
-            <p>Storlek:</p><p id="size">S</p>
-            <p>Färgtema:</p><p id="colors">Natur</p>
-            <p>Beräknad kostnad:</p><p id="cost">1650:-</p>
+            <div class="info-row"><p>Storlek:</p><p class="bolder" id="size">S</p></div>
+            <div class="info-row"><p>Färgtema:</p><p class="bolder" id="colors">Natur</p></div>
+            <div class="info-row"><p>Beräknad kostnad:</p><p class="bolder" id="cost">1650:-</p></div>
         </div>
 
-        <button type="submit" class="buy-button">
+        <button type="submit" class="buy-button" id="buy-sheeting">
             <span>Lägg i varukorg</span>
             <img class="buy-cart" src="images/icons/shopping-bag.svg" alt="">
         </button>
 
         <div class="purple-info">
             <h3>Sheeting</h3>
-            <p>Aldrig ett udda får!</p>
+            <p id="more-padding">Aldrig ett udda får!</p>
             <p>Sheeting är stickad efter mönster från DROPS Design och finns att få uppstickad 
                 i storlekarna S, M och L. Lägg till eventuella personliga detaljer i varukorgen.
             </p>
-            <div class="sheep-garden">
-                <!-- svart får -->
-            </div>
+            <img src="images/icons/sheepblack.png" alt="" id="black-sheep">
             <p>Den här koftan stickas i 100% fårull, och med 100% omtanke.</p>
 
-            <p class="color-schemes">Färgteman:</p>
+            <p id="color-schemes">Färgteman:</p>
             <div class="color-box">
                 <p>Natur:</p>
-                <!-- Färger -->
+                <img src="images/icons/naturetheme.png" alt="" class="scheme">
             </div>
             <div class="color-box">
                 <p>Mörkt:</p>
-                <!-- Färger -->
+                <img src="images/icons/darktheme.png" alt="" class="scheme">
             </div>
         </div>
     </div>
