@@ -29,6 +29,7 @@ body img {
     padding-top: 60px;
     padding-bottom: 10px;
 }
+
 /* Meny för mobil */
 #hamburger-menu {
     border: none;
@@ -75,7 +76,7 @@ nav li {
     width: 100%;
 }
 
-nav li:hover{
+nav li:hover {
     background-color: var(--lavender);
 }
 
@@ -112,6 +113,7 @@ nav a {
     width: 100%;
     max-height: 300px;
 }
+
 .ontop-box {
     position: absolute;
     bottom: 1rem;
@@ -206,6 +208,7 @@ nav a {
     grid-template-columns: 0.1fr 2fr 0.1fr;
     grid-template-rows: auto;
 }
+
 .preview-box button {
     width: 40px;
     background-color: white;
@@ -247,10 +250,10 @@ nav a {
 }
 
 .product-container {
-   padding: 10px 25px 10px;
-   display: flex;
-   flex-direction: column;
-   gap: 10px;
+    padding: 10px 25px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .product-container h3 {
@@ -289,7 +292,7 @@ nav a {
     position: absolute;
     top: 0;
     width: 100%;
-    background-color:var(--grayseethrough);
+    background-color: var(--grayseethrough);
 }
 
 #handmade-box h2 {
@@ -356,7 +359,7 @@ nav a {
     background-color: var(--mint);
 }
 
-.faq-container h2{
+.faq-container h2 {
     font-family: var(--modern);
     border-bottom: solid black 1px;
     font-size: 1.3rem;
@@ -387,13 +390,14 @@ nav a {
     margin-top: 0;
     margin-left: 10px;
     margin-right: 10px;
-    padding-bottom: 30px;;
+    padding-bottom: 30px;
+    ;
 }
 
 /* Sticka-själv-sektion */
 .knit-it {
     position: relative;
-    
+
 }
 
 #folded-img {
@@ -429,15 +433,16 @@ nav a {
 }
 
 .knit-it-text a {
-background-color: var(--mint);
-padding: 10px 40px;
-color: black;
-text-decoration: none;
-font-family: var(--regular);
-font-weight: 600;
-font-size: 1.3rem;
-align-self: center;
-border-radius: 5px;;
+    background-color: var(--mint);
+    padding: 10px 40px;
+    color: black;
+    text-decoration: none;
+    font-family: var(--regular);
+    font-weight: 600;
+    font-size: 1.3rem;
+    align-self: center;
+    border-radius: 5px;
+    ;
 }
 
 /* Footern */
@@ -515,7 +520,7 @@ footer {
     font-family: var(--regular);
 }
 
-.old-crumb a{
+.old-crumb a {
     text-decoration: none;
     color: var(--darkgray);
 }
@@ -525,29 +530,28 @@ footer {
 .product-page {
     display: flex;
     flex-direction: column;
-    margin-left: 20px;
-    margin-right: 20px;
 }
 
 .product-page h1 {
     margin-top: 20px;
-font-family: var(--modern);
+    font-family: var(--modern);
+    margin-left: 20%;
 }
 
 .type-of-product {
-    
-    display: grid;
-    grid-template-columns:(repeat(4, 1fr));
-    grid-template-rows:(repeat(4, 1fr));
-    margin-top: 20px;
+    padding-top: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
 }
 
 .tops-header {
+    width: 100%;
     display: flex;
     background-color: var(--lavender);
     justify-content: space-around;
-    grid-row: 1;
-    padding: 10px;
+    padding: 10px 20px;
+    gap: 20px;
 }
 
 .type-of-product img {
@@ -561,15 +565,46 @@ font-family: var(--modern);
     font-size: 1.7rem;
 }
 
+.all-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+    padding-top: 10px;
+    margin-bottom: 20px;
+}
+
+.these-items {
+    border: 3px solid var(--darkgray);
+    font-family: var(--regular);
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.these-items img {
+    width: 100%;
+    height: 100px;
+}
+
+#for-mittens {
+    background-color: var(--darkmint);
+}
+
+
+
+/* Enskilda produkter */
+.product-overview {
+    display: flex;
+    flex-direction: column;
+}
+
 .all-product-img {
     display: flex;
     flex-direction: column;
     margin: 0 auto;
-}
-
-.product-overview {
-    display: flex;
-    flex-direction: column;
 }
 
 .product-overview h1 {
@@ -580,7 +615,7 @@ font-family: var(--modern);
     padding-top: 40px;
 }
 
-.product-img-view{
+.product-img-view {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -627,12 +662,12 @@ font-family: var(--modern);
 }
 
 .overlay::after {
-content: "";
-position: absolute;
-inset: 0;
-background-color: var(--grayseethrough);
-opacity: 1;
-transition: opacity 0.2s;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--grayseethrough);
+    opacity: 1;
+    transition: opacity 0.2s;
 }
 
 .overlay.active::after {
@@ -650,7 +685,7 @@ transition: opacity 0.2s;
 
 .name-price {
     display: grid;
-    grid-template-columns: 1fr 1fr ;
+    grid-template-columns: 1fr 1fr;
     grid-template-rows: 1.2fr 1fr;
     align-items: center;
     padding-left: 20px;
@@ -728,10 +763,10 @@ transition: opacity 0.2s;
     border-radius: 10px;
 }
 
-.purple-info h3{
-font-family: var(--modern);
-font-size: 2.3rem;
-font-weight: 400;
+.purple-info h3 {
+    font-family: var(--modern);
+    font-size: 2.3rem;
+    font-weight: 400;
 }
 
 .purple-info p {
@@ -766,122 +801,123 @@ font-weight: 400;
 
 
 
-@media(min-width: 390px){
+@media(min-width: 390px) {
     .preview-product img {
-    height: 200px;
-}
+        height: 200px;
+    }
 }
 
 
-@media(min-width: 450px){
+@media(min-width: 450px) {
 
     .ontop-box h1 {
         font-size: 2rem;
     }
+
     .ontop-box a {
-    color: black;
-    font-size: 1.4rem;
-    padding-left: 20px;
-}
+        color: black;
+        font-size: 1.4rem;
+        padding-left: 20px;
+    }
 
-.unique a {
-    font-size: 1.6rem;
-}
+    .unique a {
+        font-size: 1.6rem;
+    }
 
-#material-process {
-    bottom: 20%;
-    gap: 50px;
-}
+    #material-process {
+        bottom: 20%;
+        gap: 50px;
+    }
 
-#sheep-icon {
-    width: 6rem;
-}
+    #sheep-icon {
+        width: 6rem;
+    }
 
-#hearts-icon {
-    width: 5rem;
-}
+    #hearts-icon {
+        width: 5rem;
+    }
 
-.info-p {
-    font-size: 1.4rem;
-}
+    .info-p {
+        font-size: 1.4rem;
+    }
 
-.faq-container h2{
-font-size: 1.6rem;
-}
+    .faq-container h2 {
+        font-size: 1.6rem;
+    }
 
-.knit-it-text h2 {
-    font-size: 1.6rem;
-    margin-bottom: 0;
-}
+    .knit-it-text h2 {
+        font-size: 1.6rem;
+        margin-bottom: 0;
+    }
 
-.knit-it-text p {
-    font-size: 1.4rem;
-}
+    .knit-it-text p {
+        font-size: 1.4rem;
+    }
 
-.knit-it-text a {
-    font-size: 1.5rem;
-}
+    .knit-it-text a {
+        font-size: 1.5rem;
+    }
 }
 
 @media(min-width: 480px) {
-    
-/* Karusellen med populära artiklar*/
-.article-carousel{
-    gap: 5px;
-}
 
-.preview-product {
-    flex: 0 0 50%;
-    flex-basis: 49%;
-    min-width: 48%;
-}
+    /* Karusellen med populära artiklar*/
+    .article-carousel {
+        gap: 5px;
+    }
 
-.preview-product img {
-    height: 130px;
-}
+    .preview-product {
+        flex: 0 0 50%;
+        flex-basis: 49%;
+        min-width: 48%;
+    }
 
-.product-container h3 {
-    margin: 0;
-    font-size: 1.1rem;
-}
+    .preview-product img {
+        height: 130px;
+    }
 
-.product-container p {
-    font-size: 0.9rem;
-}
+    .product-container h3 {
+        margin: 0;
+        font-size: 1.1rem;
+    }
 
-.product-link {
-    text-decoration: none;
-    color: black;
-    font-weight: 600;
-    font-size: 0.9rem;
-    padding: 4px 30px;
-    Background-color: var(--lavender);
-    align-self: center;
-}
+    .product-container p {
+        font-size: 0.9rem;
+    }
 
-#handmade-box h2 {
-    padding: 10px;
-    font-size: 2rem;
-}
+    .product-link {
+        text-decoration: none;
+        color: black;
+        font-weight: 600;
+        font-size: 0.9rem;
+        padding: 4px 30px;
+        Background-color: var(--lavender);
+        align-self: center;
+    }
 
-#handmade-info {
-    font-size: 1.5rem;
-    padding: 10px;
-}
+    #handmade-box h2 {
+        padding: 10px;
+        font-size: 2rem;
+    }
 
-.info-p {
-    font-size: 1.5rem;
-}
+    #handmade-info {
+        font-size: 1.5rem;
+        padding: 10px;
+    }
+
+    .info-p {
+        font-size: 1.5rem;
+    }
 
 
-.knit-it-text h2 {
-    font-size: 2rem;
-    margin-bottom: 15px;
-}
+    .knit-it-text h2 {
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
 
-.knit-it-text p {
-    padding-bottom: 10px;
-}
+    .knit-it-text p {
+        padding-bottom: 10px;
+    }
 
 
 }
