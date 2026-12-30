@@ -923,6 +923,18 @@ footer {
 
 }
 
+@media(min-width: 630px) {
+    .article-carousel {
+        gap: 7px;
+    }
+
+    .preview-product {
+        flex: 0 0 34%;
+        flex-basis: 32%;
+        min-width: 32%;
+    }
+}
+
 @media(min-width: 800px) {
 
     /* Sprider ut menyn */
