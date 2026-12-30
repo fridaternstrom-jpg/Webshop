@@ -286,7 +286,7 @@ nav a {
 
 #knitting-img {
     width: 100%;
-    height: auto;
+    height: fit-content;
 }
 
 #handmade-box {
@@ -806,6 +806,18 @@ footer {
     .preview-product img {
         height: 200px;
     }
+    
+    #sheep-icon {
+        width: 6rem;
+    }
+
+    #hearts-icon {
+        width: 5rem;
+    } 
+    #material-process {
+        bottom: 20%;
+        gap: 50px;
+    }
 }
 
 
@@ -823,19 +835,6 @@ footer {
 
     .unique a {
         font-size: 1.6rem;
-    }
-
-    #material-process {
-        bottom: 20%;
-        gap: 50px;
-    }
-
-    #sheep-icon {
-        width: 6rem;
-    }
-
-    #hearts-icon {
-        width: 5rem;
     }
 
     .info-p {
@@ -920,6 +919,11 @@ footer {
         padding-bottom: 10px;
     }
 
+     #material-process {
+        bottom: 5%;
+        gap: 30px;
+    }
+
 
 }
 
@@ -933,6 +937,20 @@ footer {
         flex-basis: 32%;
         min-width: 32%;
     }
+
+     #material-process {
+        bottom: 20%;
+        gap: 50px;
+    }
+}
+
+@media(min-width: 750px) {
+    #material-process {
+        flex-direction: row;
+        bottom: 5%;
+        gap: 80px;
+        align-items: end;
+    }
 }
 
 @media(min-width: 800px) {
@@ -942,12 +960,6 @@ footer {
         display: none;
     }
 
-    #header-container {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
-
     #header-container > a:first-of-type {
         order: 1;
     }
@@ -955,6 +967,8 @@ footer {
     #nav-container {
         position: static;
         order: 2;
+        width: 100%;
+        align-self: center;
     }
 
     #header-container > a:last-of-type {
@@ -964,17 +978,19 @@ footer {
     #menu {
         display: block;
         padding: 0;
-        width: auto;
+        width: 60%;
+        margin-left: 50px;
         position: static;
+
     }
 
     #menu ul {
         display: flex;
-        gap: 1rem;
     }
 
     #menu li {
         border: none;
+        padding: none;
     }
 
     #shopping-cart {
@@ -983,6 +999,51 @@ footer {
 
     #to-be-gone {
         display: none;
+    }
+
+    #menu li:hover {
+        background-color: white;
+    }
+
+    .pinned a {
+        padding: 10px;
+        background-color: var(--gray);
+        border: var(--gray) 2px solid;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+    .not-pinned a {
+        padding: 10px;
+        border: var(--gray) 2px solid;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+    .not-pinned a:hover {
+        background-color: var(--mint);
+    }
+
+}
+
+@media (min-width: 1000px) {
+    .margin-container {
+        flex-direction: row;
+        gap: 50px;
+    }
+
+    .article-carousel {
+        gap: 5px;
+    }
+
+    .preview-product {
+        flex: 0 0 50%;
+        flex-basis: 48%;
+        min-width: 49%;
+    }
+
+    .unique {
+        max-width: 350px;
     }
 
 }
